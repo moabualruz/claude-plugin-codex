@@ -9,7 +9,7 @@ permissions:
 jobs:
   ci:
     name: CI
-    runs-on: [self-hosted, linux, x64, generic]
+    runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
